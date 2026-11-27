@@ -7,7 +7,6 @@ worker fleet — with live progress via SSE and full observability through
 Prometheus + Grafana.
 
 ## Architecture
-
 ```mermaid
 flowchart LR
     UI[Web UI] -->|multipart upload| API[FastAPI]
